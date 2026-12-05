@@ -1,0 +1,6 @@
+utc,event_id,actor,resource,decision,role
+2026-01-15T08:55:00Z,E01,staff-17,support-queue,allow,support
+2026-01-15T09:02:00Z,E02,staff-17,wiki,allow,design
+2026-01-15T09:05:00Z,E03,staff-17,support-queue,allow,support
+2026-01-15T09:06:00Z,E04,staff-22,support-queue,allow,support
+2026-01-15T09:09:00Z,E05,staff-17,support-queue,deny,design
