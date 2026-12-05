@@ -1,0 +1,8 @@
+{"id":"D1","source":"change","at":"2026-04-04T09:00:00Z","asset":"api","summary":"Freigegebenes Release für Dienst api ist v4.2.","links":[]}
+{"id":"D2","source":"runner","at":"2026-04-04T09:05:45Z","asset":"api","summary":"Rollout protokolliert Artefakt v4.1.","links":["D1"]}
+{"id":"D3","source":"observer","at":"2026-04-04T09:05:50Z","asset":"api","summary":"Instanz meldet aktive Version v4.1.","links":["D2"]}
+{"id":"D4","source":"observer","at":"2026-04-04T09:06:40Z","asset":"web","summary":"Web-Oberfläche meldet Version v4.2.","links":[]}
+{"id":"D5","source":"change","at":"2026-04-04T09:09:00Z","asset":"api","summary":"Korrektur für falsche Artefaktauswahl bestätigt.","links":["D1","D3"]}
+{"id":"D6","source":"runner","at":"2026-04-04T09:11:45Z","asset":"api","summary":"Zweiter Rollout verwendet v4.2.","links":["D5"]}
+{"id":"D7","source":"observer","at":"2026-04-04T09:11:50Z","asset":"api","summary":"Instanz meldet aktive Version v4.2.","links":["D6"]}
+{"id":"D8","source":"observer","at":"2026-04-04T09:12:40Z","asset":"api","summary":"Leseprobe auf der korrigierten Instanz bestanden.","links":["D7"]}

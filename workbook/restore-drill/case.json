@@ -1,0 +1,42 @@
+{
+  "title": "Wiederherstellungsprobe · grüner Job, fehlende Tabelle",
+  "briefing": "Eine Demo-Datenbank wird aus einem Sicherungssatz wiederhergestellt. Kläre, welche Prüfungen welche Aussage tragen.",
+  "clock_offsets": {
+    "ticket": 0,
+    "backup": 30,
+    "verify": -15
+  },
+  "questions": [
+    {
+      "key": "widerspruch",
+      "prompt": "Welche zwei Ereignisse belegen erfolgreichen Jobstatus und gleichzeitig einen fachlichen Mangel?",
+      "mode": "set",
+      "answer": [
+        "R3",
+        "R5"
+      ],
+      "hint": "Vergleiche Jobstatus und Sollschema."
+    },
+    {
+      "key": "behebung",
+      "prompt": "Ordne Mangel, Nachladen und abschließende Prüfung.",
+      "mode": "sequence",
+      "answer": [
+        "R5",
+        "R6",
+        "R7"
+      ],
+      "hint": "Folge dem Datenbereich invoices."
+    },
+    {
+      "key": "umfang",
+      "prompt": "Welche zwei Ereignisse belegen die Anforderungen und deren abschließende Prüfung?",
+      "mode": "set",
+      "answer": [
+        "R1",
+        "R7"
+      ],
+      "hint": "Die Verbindungskontrolle prüft noch keinen Tabelleninhalt."
+    }
+  ]
+}

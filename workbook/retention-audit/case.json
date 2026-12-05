@@ -1,0 +1,41 @@
+{
+  "title": "Aufbewahrung · Löschung und Nachweis zeitlich trennen",
+  "briefing": "Ein Testmandant verlangt das Entfernen eines abgelaufenen Exports. Unterscheide Auftrag, Verarbeitung und nachgelagerte Prüfung.",
+  "clock_offsets": {
+    "queue": 20,
+    "store": -10,
+    "audit": 0
+  },
+  "questions": [
+    {
+      "key": "hauptspeicher",
+      "prompt": "Welche zwei Belege dokumentieren Ausführung und Nachprüfung am Primärspeicher?",
+      "mode": "set",
+      "answer": [
+        "T5",
+        "T6"
+      ],
+      "hint": "Nutze den richtigen Mandanten."
+    },
+    {
+      "key": "offen",
+      "prompt": "Welcher Befund und welcher Folgeauftrag zeigen die offene Replikatprüfung?",
+      "mode": "sequence",
+      "answer": [
+        "T7",
+        "T8"
+      ],
+      "hint": "Ein Folgeauftrag ist noch kein Abschlussbeleg."
+    },
+    {
+      "key": "vorher",
+      "prompt": "Welche zwei Belege zeigen, dass Annahme und Entfernung zeitlich auseinanderliegen? Nenne die Annahme und den nachfolgenden positiven Inventarfund.",
+      "mode": "set",
+      "answer": [
+        "T2",
+        "T3"
+      ],
+      "hint": "Suche die erste Inventur nach der Queue-Annahme."
+    }
+  ]
+}

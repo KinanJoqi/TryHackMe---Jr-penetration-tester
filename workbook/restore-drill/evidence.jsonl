@@ -1,0 +1,8 @@
+{"id":"R1","source":"ticket","at":"2026-04-04T08:00:00Z","asset":"ledger","summary":"Freigabe der isolierten Wiederherstellungsprobe mit zwei Pflicht-Tabellen.","links":[]}
+{"id":"R2","source":"backup","at":"2026-04-04T08:02:30Z","asset":"ledger","summary":"Sicherung S91 mit zwei logischen Datenbereichen abgeschlossen.","links":["R1"]}
+{"id":"R3","source":"backup","at":"2026-04-04T08:07:30Z","asset":"ledger","summary":"Restore-Job J12 meldet Erfolg.","links":["R2"]}
+{"id":"R4","source":"verify","at":"2026-04-04T08:07:50Z","asset":"ledger","summary":"Verbindung zur restaurierten Instanz erfolgreich.","links":["R3"]}
+{"id":"R5","source":"verify","at":"2026-04-04T08:08:45Z","asset":"ledger","summary":"Schema-Vergleich meldet fehlende Tabelle invoices.","links":["R3","R1"]}
+{"id":"R6","source":"backup","at":"2026-04-04T08:11:30Z","asset":"ledger","summary":"Separater Datenbereich invoices aus S91 nachgeladen.","links":["R5","R2"]}
+{"id":"R7","source":"verify","at":"2026-04-04T08:11:50Z","asset":"ledger","summary":"Schema- und Zeilenzahlprüfung für beide Pflicht-Tabellen erfolgreich.","links":["R6","R1"]}
+{"id":"R8","source":"verify","at":"2026-04-04T08:12:45Z","asset":"sandbox","summary":"Zeilenzahl einer unabhängigen Testinstanz geprüft.","links":[]}

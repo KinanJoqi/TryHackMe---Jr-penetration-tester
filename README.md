@@ -2,6 +2,28 @@
 
 A personal cybersecurity learning portfolio for authorized TryHackMe labs. This repository is a learning journal, not evidence of certification or completed rooms.
 
+## Defensives Fallbuch
+
+Ein Restore-Job meldet Erfolg, aber in der Datenbank fehlt eine Tabelle. Welche Belege zeigen, was passiert ist? Das Fallbuch enthält drei unabhängige Untersuchungen mit jeweils acht fiktiven Ereignissen aus mehreren Quellen. Du kannst Zeitstempel korrigieren lassen, Verweisen bis zum Ursprungsbeleg folgen und eigene Antworten lokal bewerten.
+
+![Fallakte einer Wiederherstellungsprobe mit Quellenfilter und Belegverweisen](docs/preview.png)
+
+| Fall | Fragestellung |
+| --- | --- |
+| [Wiederherstellungsprobe](workbook/restore-drill) | Wann ist tatsächlich belegt, dass die geforderten Tabellen vorhanden waren? |
+| [Deployment-Review](workbook/deployment-review) | Welche Version lief auf dem freigegebenen Dienst? |
+| [Aufbewahrungsprüfung](workbook/retention-audit) | Welche Kopie wurde gelöscht, für welche fehlt die Abschlussprüfung? |
+| [Ursprüngliche Zugriffsprüfung](cases/access-review) | Was durfte eine Person nach ihrem Teamwechsel noch sehen? |
+
+```bash
+python3 -m casebook brief restore-drill
+python3 -m casebook timeline restore-drill
+python3 -m casebook trace restore-drill R7
+python3 -m casebook notebook restore-drill > fallakte.html
+```
+
+Die HTML-Fallakte ist eigenständig, filterbar und druckbar. Der [Leitfaden](docs/workbook.md) erklärt Antwortvorlage, Prüfer und Beleggrenzen. Die Übungen sind eigenständig verfasst und von den TryHackMe-Kursräumen unabhängig.
+
 ## Learning roadmap
 - [ ] Networking and Linux fundamentals
 - [ ] Web security fundamentals

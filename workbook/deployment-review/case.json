@@ -1,0 +1,42 @@
+{
+  "title": "Freigabeprüfung · welche Version lief tatsächlich?",
+  "briefing": "Vergleiche genehmigten Stand, ausgeführten Rollout und Messung nach der Korrektur.",
+  "clock_offsets": {
+    "change": 0,
+    "runner": 45,
+    "observer": -20
+  },
+  "questions": [
+    {
+      "key": "abweichung",
+      "prompt": "Welche Belege vergleichen die Freigabe mit dem zuerst beobachteten Istzustand der API?",
+      "mode": "set",
+      "answer": [
+        "D1",
+        "D3"
+      ],
+      "hint": "Beziehe dich auf die beobachtete Instanz."
+    },
+    {
+      "key": "korrektur",
+      "prompt": "Ordne Korrekturfreigabe, Rollout, Versionsmessung und Leseprobe.",
+      "mode": "sequence",
+      "answer": [
+        "D5",
+        "D6",
+        "D7",
+        "D8"
+      ],
+      "hint": "Trenne Ausführung von anschließender Messung."
+    },
+    {
+      "key": "fremd",
+      "prompt": "Welcher Eintrag gehört zu einem anderen Dienst?",
+      "mode": "set",
+      "answer": [
+        "D4"
+      ],
+      "hint": "Prüfe das Asset-Feld."
+    }
+  ]
+}

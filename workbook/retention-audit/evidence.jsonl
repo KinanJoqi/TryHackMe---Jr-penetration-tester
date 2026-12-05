@@ -1,0 +1,8 @@
+{"id":"T1","source":"audit","at":"2026-04-04T12:00:00Z","asset":"tenant-A","summary":"Auftrag für Export E9 dokumentiert.","links":[]}
+{"id":"T2","source":"queue","at":"2026-04-04T12:01:20Z","asset":"tenant-A","summary":"Löschauftrag für E9 angenommen.","links":["T1"]}
+{"id":"T3","source":"audit","at":"2026-04-04T12:02:00Z","asset":"tenant-A","summary":"Inventarliste enthält E9 weiterhin.","links":["T2"]}
+{"id":"T4","source":"store","at":"2026-04-04T12:03:50Z","asset":"tenant-B","summary":"Export E9 eines anderen Mandanten entfernt.","links":[]}
+{"id":"T5","source":"store","at":"2026-04-04T12:04:50Z","asset":"tenant-A","summary":"Entfernen von E9 im Primärspeicher bestätigt.","links":["T2"]}
+{"id":"T6","source":"audit","at":"2026-04-04T12:06:00Z","asset":"tenant-A","summary":"Prüflauf findet E9 im Primärinventar nicht mehr.","links":["T5"]}
+{"id":"T7","source":"audit","at":"2026-04-04T12:07:00Z","asset":"tenant-A","summary":"Replikatprüfung meldet E9 weiterhin vorhanden.","links":["T1"]}
+{"id":"T8","source":"queue","at":"2026-04-04T12:08:20Z","asset":"tenant-A","summary":"Folgeauftrag zur Replikatprüfung akzeptiert.","links":["T7"]}
